@@ -8,7 +8,7 @@
 
 This repository contains the data, inputs, and analysis scripts for our comparative study evaluating AI-driven molecular generation against classical fingerprint-based virtual screening for discovering novel JAK2 inhibitors. The study compares **GenMol** (discrete diffusion-based de novo generation) with **infiniSee Analog Hunter** (ECFP4/Tanimoto screening of 4.7 million compounds), using baricitinib (BARI) as a reference scaffold.
 
-**GenMol is developed by NVIDIA (Lee et al. 2025) and was used as provided via the NVIDIA API.** It is not included in, or developed by, this repository; the `GenMol/` directory contains only inputs and generated outputs.
+**GenMol is developed by NVIDIA (Lee et al. 2025) and was used via the NVIDIA web server.** The GenMol/ directory contains only inputs submitted to the server and the generated outputs returned by it.
 
 ### Key Findings
 
