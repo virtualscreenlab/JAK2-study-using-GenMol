@@ -89,9 +89,9 @@ This is not a controlled head-to-head benchmark of algorithm classes. QED is an 
 
 ## Associated manuscript
 
-**Scaffold Decoration and Library Screening Under Different Constraint Strategies: A Computational Case Study of Generative AI and Similarity-Based Screening for JAK2 Inhibitor Discovery**
+**Generative AI vs. Virtual Screening in Drug Design: Role of Scaffold Constraints for Structure-Based JAK2 Modeling**
 
-Sergey Shityakov, Viktoria Feoktistova, Carola Y. Förster, Ekaterina V. Skorb and Thomas Dandekar.
+Sergey Shityakov, Viktoria Feoktistova, Carola Y. Förster, Ekaterina V. Skorb, Thomas Dandekar and Michael Nosonovsky
 
 ## Research group
 
